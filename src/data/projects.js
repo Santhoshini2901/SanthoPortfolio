@@ -90,7 +90,7 @@ export const projects = [
     'HTML',
     'CSS'
   ],
-  github: 'CSS/Book_project',
+  github: 'https://github.com/Santhoshini2901/WEB-Development-projects/tree/main/CSS/Book_project',
   demo: 'https://webdevelopmentbookproject.vercel.app/',
 },
 ]
