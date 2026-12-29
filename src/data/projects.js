@@ -38,7 +38,6 @@ export const projects = [
   github: 'https://github.com/Umabalan-259/SMART-RATION-MANAGEMENT-SYSTEM-PROJECT',
   demo: 'https://smart-ration-project.vercel.app/',
 },
-,
   {
     id: 'hrms',
     title: 'Human Resource Management System (HRMS)',
