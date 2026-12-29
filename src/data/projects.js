@@ -5,26 +5,40 @@
 //  (Only set 'Completed' when it really is.)
 // ============================================================
 export const projects = [
-  {
-    id: 'smart-ration',
-    title: 'AI Powered Smart Ration Management System',
-    status: 'In Progress',
-    description:
-      'An AI-assisted ration management solution designed to improve ration distribution, beneficiary management, and booking processes.',
-    features: [
-      'Beneficiary verification',
-      'Inventory management',
-      'Pickup slot booking',
-      'Booking status tracking',
-      'Notifications',
-      'Voice-based assistance',
-    ],
-    featuresLabel: 'Planned features',
-    goal: 'Goal: improve accessibility, reduce crowding, and make ration distribution more efficient.',
-    tech: ['React', 'TypeScript', 'Vite', 'Python', 'FastAPI', 'SQLAlchemy', 'Database (as implemented)'],
-    github: 'Soon...',
-    demo: 'Soon...',
-  },
+ 
+{
+  id: 'smart-ration',
+  title: 'AI-Powered Smart Ration Management System',
+  status: 'Completed',
+  description:
+    'A full-stack smart ration management application designed to simplify beneficiary management, ration inventory, pickup slot booking, and distribution tracking.',
+  features: [
+    'Beneficiary management',
+    'Ration inventory management',
+    'Pickup slot booking',
+    'Booking status tracking',
+    'Notifications',
+    'Voice-based assistance'
+  ],
+  featuresLabel: 'Key features',
+  goal: 'Goal: improve accessibility, reduce crowding, and make ration distribution more efficient.',
+  tech: [
+    'React',
+    'TypeScript',
+    'Vite',
+    'Python',
+    'FastAPI',
+    'SQLAlchemy',
+    'PostgreSQL',
+    'Neon',
+    'Docker',
+    'Render',
+    'Vercel'
+  ],
+  github: 'https://github.com/Umabalan-259/SMART-RATION-MANAGEMENT-SYSTEM-PROJECT',
+  demo: 'https://smart-ration-project.vercel.app/',
+},
+,
   {
     id: 'hrms',
     title: 'Human Resource Management System (HRMS)',
