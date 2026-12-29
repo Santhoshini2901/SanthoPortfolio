@@ -35,7 +35,7 @@ export const projects = [
     'Render',
     'Vercel'
   ],
-  github: 'https://github.com/Umabalan-259/SMART-RATION-MANAGEMENT-SYSTEM-PROJECT',
+  github: 'https://github.com/Santhoshini2901/Smart_Ration_Project',
   demo: 'https://smart-ration-project.vercel.app/',
 },
  {
