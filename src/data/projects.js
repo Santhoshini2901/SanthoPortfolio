@@ -21,7 +21,6 @@ export const projects = [
     'Voice-based assistance'
   ],
   featuresLabel: 'Key features',
-  goal: 'Goal: improve accessibility, reduce crowding, and make ration distribution more efficient.',
   tech: [
     'React',
     'TypeScript',
@@ -53,7 +52,6 @@ export const projects = [
     'CSS styling and layout'
   ],
   featuresLabel: 'Key features',
-  goal: 'Goal: improve frontend development skills through practical HTML and CSS implementation.',
   tech: [
     'HTML',
     'CSS'
