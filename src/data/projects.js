@@ -71,7 +71,26 @@ export const projects = [
     demo: 'Soon...',
   },
  {
-  id:'Book-project',
-  title: 'Book Show App',
- },
+  id: 'web-development-book',
+  title: 'Web Development Book Project',
+  status: 'Completed',
+  description:
+    'A book showcase website developed using HTML and CSS to practice webpage structure, styling, layouts, and design.',
+  features: [
+    'Book showcase section',
+    'Navigation bar',
+    'Product display layout',
+    'About Us section',
+    'Contact section',
+    'CSS styling and layout'
+  ],
+  featuresLabel: 'Key features',
+  goal: 'Goal: improve frontend development skills through practical HTML and CSS implementation.',
+  tech: [
+    'HTML',
+    'CSS'
+  ],
+  github: 'CSS/Book_project',
+  demo: 'https://webdevelopmentbookproject.vercel.app/',
+},
 ]
