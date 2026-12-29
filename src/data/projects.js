@@ -38,6 +38,29 @@ export const projects = [
   github: 'https://github.com/Umabalan-259/SMART-RATION-MANAGEMENT-SYSTEM-PROJECT',
   demo: 'https://smart-ration-project.vercel.app/',
 },
+ {
+  id: 'web-development-book',
+  title: 'Web Development Book Project',
+  status: 'Completed',
+  description:
+    'A book showcase website developed using HTML and CSS to practice webpage structure, styling, layouts, and design.',
+  features: [
+    'Book showcase section',
+    'Navigation bar',
+    'Product display layout',
+    'About Us section',
+    'Contact section',
+    'CSS styling and layout'
+  ],
+  featuresLabel: 'Key features',
+  goal: 'Goal: improve frontend development skills through practical HTML and CSS implementation.',
+  tech: [
+    'HTML',
+    'CSS'
+  ],
+  github: 'https://github.com/Santhoshini2901/WEB-Development-projects/tree/main/CSS/Book_project',
+  demo: 'https://webdevelopmentbookproject.vercel.app/',
+},
   {
     id: 'hrms',
     title: 'Human Resource Management System (HRMS)',
@@ -70,27 +93,4 @@ export const projects = [
     github: 'https://github.com/Vimal4hckr/FullStack-Collaborative-THRON-S-5',
     demo: 'Soon...',
   },
- {
-  id: 'web-development-book',
-  title: 'Web Development Book Project',
-  status: 'Completed',
-  description:
-    'A book showcase website developed using HTML and CSS to practice webpage structure, styling, layouts, and design.',
-  features: [
-    'Book showcase section',
-    'Navigation bar',
-    'Product display layout',
-    'About Us section',
-    'Contact section',
-    'CSS styling and layout'
-  ],
-  featuresLabel: 'Key features',
-  goal: 'Goal: improve frontend development skills through practical HTML and CSS implementation.',
-  tech: [
-    'HTML',
-    'CSS'
-  ],
-  github: 'https://github.com/Santhoshini2901/WEB-Development-projects/tree/main/CSS/Book_project',
-  demo: 'https://webdevelopmentbookproject.vercel.app/',
-},
 ]
