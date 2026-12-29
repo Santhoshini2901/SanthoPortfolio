@@ -70,4 +70,8 @@ export const projects = [
     github: 'https://github.com/Vimal4hckr/FullStack-Collaborative-THRON-S-5',
     demo: 'Soon...',
   },
+ {
+  id:'Book-project',
+  title: 'Book Show App',
+ },
 ]
